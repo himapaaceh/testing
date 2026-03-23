@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HIMAPA</title>
+<link rel="stylesheet" href="style.css">
+
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+
+<script>
+(function(){
+  emailjs.init("YOUR_PUBLIC_KEY");
+})();
+</script>
+
+
+
+
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<!-- CONTACT SECTION -->
+<section class="contact">
+  <div class="container">
+    <h2 class="section-title">Kontak</h2>
+
+    <div class="contact-container">
+
+      <!-- CONTACT INFO -->
+      <div class="contact-info">
+        <h3>Hubungi Kami</h3>
+        <p>Email: himapaaceh@gmail.com</p>
+        <p>Lokasi: Aceh, Indonesia</p>
+
+        <div class="social-icons">
+          <a href="https://www.facebook.com/share/16nBTNZt5p/"><i class="fab fa-facebook"></i></a>
+          <a href="https://www.instagram.com/himapa__aceh?igsh=MTV6a2k5OWR2ejBhdA="><i class="fab fa-instagram"></i></a>
+          <a href="https://youtube.com/@himapaaceh?si=lcgQ5AVzxVdDgoq8"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <!-- CONTACT FORM -->
+   <form class="contact-form" id="contactForm">
+  <input type="text" name="name" placeholder="Nama Lengkap" required>
+  <input type="email" name="email" placeholder="Email" required>
+  <textarea name="message" placeholder="Pesan..." required></textarea>
+  <button type="submit">Kirim Pesan</button>
+</form>
+
+
+
+<script>
+document.getElementById("contactForm").addEventListener("submit", function(e) {
+  e.preventDefault();
+
+  emailjs.sendForm("service_ip1yo4m", "twic4R3fqy-DXblT9y", this)
+    .then(function() {
+      alert("Pesan berhasil dikirim ke email!");
+    }, function(error) {
+      alert("Gagal mengirim pesan");
+      console.log(error);
+    });
+});
+</script>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+<!-- EmailJS -->
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+
+<script>
+(function(){
+  emailjs.init("juB69AajVm62R65WV"); // PUBLIC KEY
+})();
+
+document.getElementById("contactForm").addEventListener("submit", function(e) {
+  e.preventDefault();
+
+  emailjs.sendForm(
+    "service_muojgic",     // SERVICE ID
+    "template_i4rtalj",    // TEMPLATE ID
+    this
+  )
+  .then(function() {
+    alert("Pesan berhasil dikirim ke email!");
+  }, function(error) {
+    alert("Gagal mengirim pesan");
+    console.log(error);
+  });
+});
+</script>
+
+</body>
+</html>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026himapaaceh@gmail.com</p>
+</footer>
